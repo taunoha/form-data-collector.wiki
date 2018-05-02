@@ -34,7 +34,7 @@ $sql = apply_filters('fdc_entries_search_sql', $sql);
 $sql = apply_filters('fdc_entries_request_sql', $sql);
 ```
 
-## Action Hooks
+## Actions
 
 ```php
 do_action('fdc_after_entry_inserted', $entry_id);
