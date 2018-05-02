@@ -1,0 +1,52 @@
+## Filters
+
+```php
+$allowed_fields = apply_filters('fdc_allowed_entry_fields', null, $data);
+```
+```php
+$data = apply_filters('fdc_pre_save_entry_post_data', $data);
+```
+```php
+$wp_list_table_columns = apply_filters('fdc_manage_entries_columns', $columns);
+```
+```php
+wp_send_json_error( apply_filters('fdc_entry_after_save_error_response', $entry_id) );
+```
+```php
+wp_send_json_success( apply_filters('fdc_entry_after_save_success_response', $entry_id) );
+```
+```php
+wp_send_json_error( apply_filters('fdc_entry_after_delete_error_response', $entry_id) );
+```
+```php
+wp_send_json_success( apply_filters('fdc_entry_after_delete_success_response', $entry_id) );
+```
+```php
+$override_file_upload_handler = apply_filters('fdc_override_upload_handler', false);
+```
+```php
+$sql = apply_filters('fdc_entries_search_sql', $sql);
+```
+```php
+$sql = apply_filters('fdc_entries_request_sql', $sql);
+```
+
+## Action Hooks
+
+```php
+do_action('fdc_after_entry_inserted', $entry_id);
+```
+```php
+do_action('fdc_after_entry_deleted', $entry_id, $entry);
+```
+```php
+do_action('fdc_restrict_manage_entries');
+```
+```php
+do_action('fdc_manage_entries_custom_column', $item, $column_name);
+```
+```php
+do_action('fdc_before_upload_file_handler', $entry_id, $_FILES);
+```
+
+
