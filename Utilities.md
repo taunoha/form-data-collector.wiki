@@ -5,7 +5,7 @@
 *
 * Sends a POST request to WordPress.
 *
-* @param  {string|object}  Selector, jQuery object or Javascript object
+* @param  {string|object}  Selector, jQuery HTML Form object or Javascript object
 * @param  {object}         The options passed to jQuery.ajax.
 * @return {$.promise}      A jQuery promise that represents the request, decorated with an abort() method.
 */
