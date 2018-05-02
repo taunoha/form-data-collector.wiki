@@ -30,7 +30,7 @@ $entry_id = fdc_delete_entry(1);
 ```php
 $meta_id = fdc_add_entry_meta( 1, 'some_data', array('a' => 1) );
 ```
-This function doesn't check for existing meta_key. It will just add an another meta key with provided value.
+This function won't check for an existing meta_key. It will just add an another meta key with provided value.
 
 ## fdc_update_entry_meta( (int) $entry_id, (string) $meta_key, (mixed) $meta_value );
 ```php
