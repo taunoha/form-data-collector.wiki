@@ -5,7 +5,7 @@
 ```php
 $entry_id = fdc_insert_entry();
 ```
-Function expects some kind of data. Is it provided as input or is it $_POST data. If no data is provided function won't do anything.
+Function expects some kind of data. Is it provided as an input or is it provided via HTTP POST method ($_POST variable). If no data is provided function won't do anything.
 
 ## fdc_get_entries( $args = array() );
 
