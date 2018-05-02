@@ -1,5 +1,3 @@
-# Utilities
-
 ## fdc_insert_entry( $data = array() );
 
 ```php
