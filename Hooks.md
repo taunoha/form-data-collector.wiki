@@ -25,6 +25,9 @@ wp_send_json_success( apply_filters('fdc_entry_after_delete_success_response', $
 $override_file_upload_handler = apply_filters('fdc_override_upload_handler', false);
 ```
 ```php
+$upload_folder_name = apply_filters('fdc_upload_folder_name', 'fdc-{suffix}');
+```
+```php
 $sql = apply_filters('fdc_entries_search_sql', $sql);
 ```
 ```php
@@ -40,6 +43,9 @@ do_action('fdc_after_entry_inserted', $entry_id);
 do_action('fdc_after_entry_deleted', $entry_id, $entry);
 ```
 ```php
+do_action('fdc_thickbox_iframe_content', $entry_id, $entry_data);
+```
+```php
 do_action('fdc_restrict_manage_entries');
 ```
 ```php
@@ -48,5 +54,4 @@ do_action('fdc_manage_entries_custom_column', $item, $column_name);
 ```php
 do_action('fdc_before_upload_file_handler', $entry_id, $_FILES);
 ```
-
 
