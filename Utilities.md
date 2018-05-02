@@ -34,4 +34,4 @@ This function won't check for an existing meta_key. It will just add an another 
 ```php
 $meta_id = fdc_update_entry_meta( 1, 'some_data', 'Hello!' );
 ```
-The function updates the value of an existing meta key. If it does not exists, it will add it as new meta key.
+this function updates the value of an existing meta key. If it does not exists, it will add it as new meta key.
