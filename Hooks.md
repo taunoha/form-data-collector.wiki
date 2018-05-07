@@ -42,7 +42,7 @@ do_action('fdc_pre_get_entries', $query);
 do_action('fdc_after_entry_inserted', $entry_id);
 ```
 ```php
-do_action('fdc_after_entry_deleted', $entry_id, $entry);
+do_action('fdc_after_entry_deleted', $entry_id, $entry_data);
 ```
 ```php
 do_action('fdc_thickbox_iframe_content', $entry_id, $entry_data);
