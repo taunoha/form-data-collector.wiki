@@ -4,7 +4,7 @@
 $allowed_fields = apply_filters('fdc_allowed_entry_fields', null, $data);
 ```
 ```php
-$data = apply_filters('fdc_pre_save_entry_post_data', $data);
+$data = apply_filters('fdc_pre_save_entry_data', $data);
 ```
 ```php
 $wp_list_table_columns = apply_filters('fdc_manage_entries_columns', $columns);
@@ -35,7 +35,9 @@ $sql = apply_filters('fdc_entries_request_sql', $sql);
 ```
 
 ## Actions
-
+```php
+do_action('fdc_pre_get_entries', $query);
+```
 ```php
 do_action('fdc_after_entry_inserted', $entry_id);
 ```
@@ -54,4 +56,3 @@ do_action('fdc_manage_entries_custom_column', $item, $column_name);
 ```php
 do_action('fdc_before_upload_file_handler', $entry_id, $_FILES);
 ```
-
