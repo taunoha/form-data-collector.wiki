@@ -31,13 +31,15 @@ Function expects some kind of data. Is it provided as an input or is it provided
 
 ```php
 $entries = fdc_get_entries(array(
-  'ID' => '*',
-  'entry__in' => array(),
-  'blog_id' => get_current_blog_id(),
-  'entry_date_after' => '*',
-  'entry_deleted' => '',
-  'entries_per_page' => '',
-  's' => ''
+   'ID' => '*',
+   'entry__in' => array(),
+   'blog_id' => get_current_blog_id(),
+   'entry_deleted' => '',
+   'entries_per_page' => -1,
+   'offset' => 0,
+   'meta_query' => array(),
+   'date_query' => array(),
+   's' => ''
 ));
 ```
 ### fdc_delete_entry( (int) $entry_id );
