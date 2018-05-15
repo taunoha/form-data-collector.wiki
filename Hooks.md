@@ -4,8 +4,9 @@
 $allowed_fields = apply_filters('fdc_allowed_entry_fields', null, $data);
 ```
 ```php
-$data = apply_filters('fdc_pre_save_entry_data', $data);
+apply_filters('fdc_pre_save_entry_data', $data, $errors);
 ```
+Parameter `$errors` is a plain [WP_Error](https://codex.wordpress.org/Class_Reference/WP_Error) instance.
 ```php
 $wp_list_table_columns = apply_filters('fdc_manage_entries_columns', $columns);
 ```
@@ -51,7 +52,7 @@ do_action('fdc_thickbox_iframe_content', $entry_id, $entry);
 do_action('fdc_restrict_manage_entries');
 ```
 ```php
-do_action('fdc_manage_entries_custom_column', $item, $column_name);
+do_action('fdc_manage_entries_custom_column', $entry, $column_name);
 ```
 ```php
 do_action('fdc_before_upload_file_handler', $entry_id, $_FILES);
