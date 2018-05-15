@@ -4,7 +4,7 @@
 $allowed_fields = apply_filters('fdc_allowed_entry_fields', null, $data);
 ```
 ```php
-apply_filters('fdc_pre_save_entry_data', $data, $errors);
+$data = apply_filters('fdc_pre_save_entry_data', $data, $errors);
 ```
 Parameter `$errors` is a plain [WP_Error](https://codex.wordpress.org/Class_Reference/WP_Error) instance.
 ```php
@@ -29,6 +29,7 @@ $override_file_upload_handler = apply_filters('fdc_override_upload_handler', fal
 $upload_folder_name = apply_filters('fdc_upload_folder_name', 'fdc-{suffix}');
 ```
 ```php
+/* Removed in v2.2.0 */
 $sql = apply_filters('fdc_entries_search_sql', $sql);
 ```
 ```php
