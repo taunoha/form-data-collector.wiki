@@ -29,11 +29,27 @@ $override_file_upload_handler = apply_filters('fdc_override_upload_handler', fal
 $upload_folder_name = apply_filters('fdc_upload_folder_name', 'fdc-{suffix}');
 ```
 ```php
-/* Removed in v2.2.0 */
+/**
+ *
+ * Filter the search sql query
+ *
+ * @deprecated since 2.2.0
+ *
+ */
 $sql = apply_filters('fdc_entries_search_sql', $sql);
 ```
 ```php
 $sql = apply_filters('fdc_entries_request_sql', $sql);
+```
+```php
+/**
+ *
+ * Futher reading https://developer.wordpress.org/plugins/privacy/suggesting-text-for-the-site-privacy-policy/ 
+ *
+ * @since 2.2.2
+ *
+ */
+apply_filters('fdc_privacy_policy_content', $html);
 ```
 
 ## Actions
