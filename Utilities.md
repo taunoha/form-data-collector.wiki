@@ -42,7 +42,7 @@ $entries = fdc_get_entries(array(
    's' => ''
 ));
 ```
-### fdc_delete_entry( (int) $entry_id );
+### fdc_delete_entry( (int) $entry_id, $force = false );
 
 ```php
 $entry_id = fdc_delete_entry(1);
